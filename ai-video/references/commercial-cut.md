@@ -9,7 +9,7 @@ AI clips hold for about 2-4 seconds, then faces drift, hands melt, the camera wa
 10-second take shows all of it. A cut hides it: the viewer sees only the clean seconds.
 
 ## Plan: the shot list
-- **5-8 shots for a 12-20 s vertical video**, 1.5-4 s each on screen. Kaye: 56 s, about 20 shots.
+- **As many shots as the video needs**, 1.5-4 s each on screen. Kaye: 56 s, about 20 shots.
 - **Every shot a different distance or angle from the one before.** A good order for one place:
   strange hook angle → close detail → POV → wide/drone for scale → slow quiet beat → extreme close-up product hero.
 - **Two angles per place at least:** one wide to say where we are, one close for the face or the product.
